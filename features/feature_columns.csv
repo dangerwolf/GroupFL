@@ -1,0 +1,106 @@
+index_1based,internal_name_in_npz,catalog_code_name,feature,family
+1,rep0,CELL_COLUMN_mean,Column (group mean),Aggregated cell metrics
+2,rep1,r_dcol_mean,Distance to the nearest formula cell in the column (group mean),Aggregated cell metrics
+3,rep2,r_drow_mean,Distance to the nearest formula cell in the row (group mean),Aggregated cell metrics
+4,rep3,inc_area_mean,Incoming range references (group mean),Aggregated cell metrics
+5,rep4,inc_cell_mean,Incoming direct references (group mean),Aggregated cell metrics
+6,rep5,inc_refs_sum_mean,"Incoming references, total (group mean)",Aggregated cell metrics
+7,rep6,inc_xws_sum_mean,Incoming references from other worksheets (group mean),Aggregated cell metrics
+8,rep7,CELL_ROW_mean,Row (group mean),Aggregated cell metrics
+9,rep8,r_stdc_mean,Standardized value deviation within the column (group mean),Aggregated cell metrics
+10,rep9,r_stdr_mean,Standardized value deviation within the row (group mean),Aggregated cell metrics
+11,rep10,succ_nn_mean,Successor cells (group mean),Aggregated cell metrics
+12,rep11,succ_xws_nn_mean,Successor cells in other worksheets (group mean),Aggregated cell metrics
+13,rep32,CELL_COLUMN_max,Column (group maximum),Aggregated cell metrics
+14,rep33,r_dcol_max,Distance to the nearest formula cell in the column (group maximum),Aggregated cell metrics
+15,rep34,r_drow_max,Distance to the nearest formula cell in the row (group maximum),Aggregated cell metrics
+16,rep35,inc_area_max,Incoming range references (group maximum),Aggregated cell metrics
+17,rep36,inc_cell_max,Incoming direct references (group maximum),Aggregated cell metrics
+18,rep37,inc_refs_sum_max,"Incoming references, total (group maximum)",Aggregated cell metrics
+19,rep38,inc_xws_sum_max,Incoming references from other worksheets (group maximum),Aggregated cell metrics
+20,rep39,CELL_ROW_max,Row (group maximum),Aggregated cell metrics
+21,rep40,r_stdc_max,Standardized value deviation within the column (group maximum),Aggregated cell metrics
+22,rep41,r_stdr_max,Standardized value deviation within the row (group maximum),Aggregated cell metrics
+23,rep42,succ_nn_max,Successor cells (group maximum),Aggregated cell metrics
+24,rep43,succ_xws_nn_max,Successor cells in other worksheets (group maximum),Aggregated cell metrics
+25,f_len,f_len,Formula length,Formula structure
+26,f_pm,f_pm,Additive operators,Formula structure
+27,f_md,f_md,Multiplicative operators,Formula structure
+28,f_cmp,f_cmp,Comparison operator characters,Formula structure
+29,f_pow,f_pow,Power operators,Formula structure
+30,f_concat,f_concat,Concatenation operators,Formula structure
+31,f_nfunc,f_nfunc,Function calls,Formula structure
+32,f_nfunc_distinct,f_nfunc_distinct,Distinct functions,Formula structure
+33,f_depth,f_depth,Maximum nesting depth,Formula structure
+34,f_nrefs,f_nrefs,Cell references,Formula structure
+35,f_xsheet,f_xsheet,Cross-worksheet references,Formula structure
+36,f_nabs,f_nabs,Absolute references,Formula structure
+37,f_nlit,f_nlit,Numeric literals,Formula structure
+38,f_maxlit_log,f_maxlit_log,Largest literal (log),Formula structure
+39,f_has_if,f_has_if,Contains a conditional function,Formula structure
+40,f_has_lookup,f_has_lookup,Contains a lookup function,Formula structure
+41,f_has_agg,f_has_agg,Contains an aggregate function,Formula structure
+42,f_dr_min,f_dr_min,"Referenced row component, minimum",Formula structure
+43,f_dr_max,f_dr_max,"Referenced row component, maximum",Formula structure
+44,f_dr_mean,f_dr_mean,"Referenced row component, mean",Formula structure
+45,f_dc_min,f_dc_min,"Referenced column component, minimum",Formula structure
+46,f_dc_max,f_dc_max,"Referenced column component, maximum",Formula structure
+47,f_dc_distinct,f_dc_distinct,Distinct referenced column components,Formula structure
+48,f_same_row_share,f_same_row_share,References into the own row (share),Formula structure
+49,f_nranges,f_nranges,Ranges,Formula structure
+50,g_len,g_len,Group length,Geometry
+51,g_len_log,g_len_log,Group length (log),Geometry
+52,g_r0,g_r0,First row,Geometry
+53,g_r0_rel,g_r0_rel,"First row, relative",Geometry
+54,g_col,g_col,Column,Geometry
+55,g_gap_prev,g_gap_prev,Gap to the previous group,Geometry
+56,g_gap_next,g_gap_next,Gap to the next group,Geometry
+57,g_nruns_col,g_nruns_col,Groups in the column,Geometry
+58,g_len_rank_col,g_len_rank_col,Length relative to the longest group in the column,Geometry
+59,g_is_longest_col,g_is_longest_col,Longest group in the column,Geometry
+60,rep_family_log,rep_family_log,Skeleton family size (log),Repetition
+61,rep_sheets,rep_sheets,Worksheets spanned by the skeleton,Repetition
+62,rep_const_dev,rep_const_dev,Constants deviate from the family mode,Repetition
+63,g_succ_mean,g_succ_mean,Successors per cell (mean),Dependency graph
+64,g_succ_max,g_succ_max,Successors per cell (maximum),Dependency graph
+65,g_pred_mean,g_pred_mean,Precedents per cell (mean),Dependency graph
+66,g_pred_max,g_pred_max,Precedents per cell (maximum),Dependency graph
+67,g_succ_xsheet,g_succ_xsheet,Cross-worksheet share of successors (mean),Dependency graph
+68,g_pred_xsheet,g_pred_xsheet,Cross-worksheet share of precedents (mean),Dependency graph
+69,g_chain_mean,g_chain_mean,Calculation chain depth (mean),Dependency graph
+70,g_chain_max,g_chain_max,Calculation chain depth (maximum),Dependency graph
+71,g_col_std_log,g_col_std_log,Value dispersion in the column (log),Dependency graph
+72,g_row_std_log,g_row_std_log,Value dispersion in the first row (log),Dependency graph
+73,g_sheet_formula_log,g_sheet_formula_log,Formula cells in the worksheet (log),Dependency graph
+74,g_col_formula_log,g_col_formula_log,Formula cells in the column (log),Dependency graph
+75,t1_lit_diff,t1_lit_diff,Literal positions differing from the modal formula,Edit signature
+76,t1_off_diff,t1_off_diff,Offset positions differing from the modal formula,Edit signature
+77,t1_lit_logratio,t1_lit_logratio,Largest literal deviation from the modal formula (log ratio),Edit signature
+78,t1_off_disp,t1_off_disp,Total offset displacement from the modal formula,Edit signature
+79,t2_len_logratio,t2_len_logratio,Length ratio to the family modal length (log),Edit signature
+80,t2_len_std,t2_len_std,Spread of group lengths in the family,Edit signature
+81,t3_empty_share,t3_empty_share,Empty precedents (share),Edit signature
+82,t3_text_share,t3_text_share,Text precedents (share),Edit signature
+83,t3_num_share,t3_num_share,Numeric precedents (share),Edit signature
+84,t3_formula_share,t3_formula_share,Formula precedents (share),Edit signature
+85,t3_empty_n,t3_empty_n,Empty precedents (count),Edit signature
+86,t5_scale_dev,t5_scale_dev,Scale consistency deviation,Edit signature
+87,B0,B0_seq_mean,Value mean,Value sequence
+88,B1,B1_seq_std,Value standard deviation,Value sequence
+89,B2,B2_seq_min,Value minimum,Value sequence
+90,B3,B3_seq_max,Value maximum,Value sequence
+91,B4,B4_first_rel,"First value, relative magnitude",Value sequence
+92,B5,B5_last_rel,"Last value, relative magnitude",Value sequence
+93,B6,B6_mean_abs_d2,Mean absolute second difference (normalized),Value sequence
+94,B7,B7_diff_sign_stable,Sign stability of first differences,Value sequence
+95,B8,B8_neg_share,Negative values (share),Value sequence
+96,B9,B9_sign_changes,Sign changes,Value sequence
+97,B10,B10_r2_lin,Linear trend fit,Value sequence
+98,B11,B11_r2_quad,Quadratic trend fit,Value sequence
+99,B12,B12_d1_std,Standard deviation of first differences (normalized),Value sequence
+100,B13,B13_left_corr,Left sibling column: correlation,Sibling comparison
+101,B14,B14_left_lin,Left sibling column: fit residual,Sibling comparison
+102,B15,B15_left_cum,Left sibling column: fit residual on cumulative sums,Sibling comparison
+103,B16,B16_right_corr,Right sibling column: correlation,Sibling comparison
+104,B17,B17_right_lin,Right sibling column: fit residual,Sibling comparison
+105,B18,B18_right_cum,Right sibling column: fit residual on cumulative sums,Sibling comparison
