@@ -1,0 +1,86 @@
+seed,configuration,ncols,top1,top3,top5,mrr,exam
+42,Full 105 features,105,0.916,1.0,1.0,0.956,0.282
+42,Without aggregated cell metrics,81,0.926,0.979,1.0,0.954,0.297
+42,Without formula structure,80,0.916,0.989,0.989,0.948,0.282
+42,Without size and position,95,0.926,1.0,1.0,0.958,0.28
+42,Without repetition,102,0.947,1.0,1.0,0.972,0.33
+42,Without dependency graph,93,0.926,0.989,1.0,0.957,0.299
+42,Without edit signature,93,0.905,0.979,0.989,0.943,0.296
+42,Without value sequence,92,0.916,1.0,1.0,0.956,0.282
+42,Without sibling comparison,99,0.916,1.0,1.0,0.956,0.282
+42,Only aggregated cell metrics,24,0.547,0.726,0.8,0.658,0.632
+42,Only formula structure,25,0.853,0.884,0.947,0.887,0.603
+42,Only size and position,10,0.432,0.589,0.705,0.55,0.563
+42,Only repetition,3,0.705,0.895,0.916,0.808,0.382
+42,Only dependency graph,12,0.453,0.653,0.779,0.587,0.671
+42,Only edit signature,12,0.621,0.768,0.863,0.715,0.437
+42,Only value sequence,13,0.242,0.516,0.547,0.406,0.622
+42,Only sibling comparison,6,0.137,0.463,0.526,0.341,0.702
+101,Full 105 features,105,0.905,1.0,1.0,0.947,0.285
+101,Without aggregated cell metrics,81,0.895,0.979,0.989,0.936,0.294
+101,Without formula structure,80,0.884,0.979,0.989,0.93,0.286
+101,Without size and position,95,0.905,0.989,1.0,0.946,0.282
+101,Without repetition,102,0.905,0.989,1.0,0.942,0.334
+101,Without dependency graph,93,0.884,0.989,1.0,0.932,0.287
+101,Without edit signature,93,0.905,1.0,1.0,0.949,0.291
+101,Without value sequence,92,0.905,1.0,1.0,0.947,0.285
+101,Without sibling comparison,99,0.905,1.0,1.0,0.947,0.285
+101,Only aggregated cell metrics,24,0.495,0.716,0.8,0.627,0.632
+101,Only formula structure,25,0.863,0.926,0.937,0.896,0.596
+101,Only size and position,10,0.474,0.642,0.695,0.589,0.55
+101,Only repetition,3,0.716,0.905,0.937,0.814,0.372
+101,Only dependency graph,12,0.484,0.684,0.768,0.605,0.679
+101,Only edit signature,12,0.568,0.747,0.853,0.681,0.453
+101,Only value sequence,13,0.242,0.516,0.547,0.406,0.622
+101,Only sibling comparison,6,0.137,0.463,0.526,0.341,0.702
+202,Full 105 features,105,0.926,1.0,1.0,0.96,0.295
+202,Without aggregated cell metrics,81,0.926,0.979,1.0,0.956,0.303
+202,Without formula structure,80,0.884,0.958,0.989,0.93,0.292
+202,Without size and position,95,0.937,1.0,1.0,0.963,0.29
+202,Without repetition,102,0.937,0.989,1.0,0.964,0.343
+202,Without dependency graph,93,0.916,0.979,1.0,0.95,0.285
+202,Without edit signature,93,0.905,0.979,1.0,0.94,0.307
+202,Without value sequence,92,0.926,1.0,1.0,0.96,0.295
+202,Without sibling comparison,99,0.926,1.0,1.0,0.96,0.295
+202,Only aggregated cell metrics,24,0.547,0.705,0.779,0.653,0.625
+202,Only formula structure,25,0.842,0.916,0.937,0.884,0.625
+202,Only size and position,10,0.432,0.611,0.663,0.55,0.542
+202,Only repetition,3,0.705,0.916,0.937,0.811,0.401
+202,Only dependency graph,12,0.516,0.684,0.8,0.634,0.696
+202,Only edit signature,12,0.537,0.747,0.832,0.658,0.452
+202,Only value sequence,13,0.242,0.516,0.547,0.406,0.622
+202,Only sibling comparison,6,0.137,0.463,0.526,0.341,0.702
+303,Full 105 features,105,0.916,1.0,1.0,0.954,0.287
+303,Without aggregated cell metrics,81,0.895,1.0,1.0,0.94,0.289
+303,Without formula structure,80,0.937,0.989,0.989,0.96,0.299
+303,Without size and position,95,0.958,1.0,1.0,0.972,0.297
+303,Without repetition,102,0.926,0.989,0.989,0.954,0.342
+303,Without dependency graph,93,0.926,0.979,0.989,0.951,0.297
+303,Without edit signature,93,0.937,0.989,1.0,0.962,0.308
+303,Without value sequence,92,0.916,1.0,1.0,0.954,0.287
+303,Without sibling comparison,99,0.916,1.0,1.0,0.954,0.287
+303,Only aggregated cell metrics,24,0.537,0.705,0.821,0.648,0.627
+303,Only formula structure,25,0.874,0.926,0.947,0.901,0.595
+303,Only size and position,10,0.453,0.621,0.705,0.572,0.553
+303,Only repetition,3,0.674,0.874,0.895,0.783,0.397
+303,Only dependency graph,12,0.495,0.705,0.821,0.622,0.651
+303,Only edit signature,12,0.579,0.768,0.863,0.689,0.421
+303,Only value sequence,13,0.242,0.516,0.547,0.406,0.622
+303,Only sibling comparison,6,0.137,0.463,0.526,0.341,0.702
+404,Full 105 features,105,0.926,1.0,1.0,0.956,0.29
+404,Without aggregated cell metrics,81,0.895,0.968,0.989,0.936,0.29
+404,Without formula structure,80,0.895,0.968,0.989,0.935,0.285
+404,Without size and position,95,0.947,0.989,1.0,0.968,0.285
+404,Without repetition,102,0.937,0.989,1.0,0.964,0.329
+404,Without dependency graph,93,0.937,0.979,0.989,0.958,0.293
+404,Without edit signature,93,0.916,0.989,1.0,0.948,0.294
+404,Without value sequence,92,0.926,1.0,1.0,0.956,0.29
+404,Without sibling comparison,99,0.926,1.0,1.0,0.956,0.29
+404,Only aggregated cell metrics,24,0.537,0.737,0.779,0.661,0.633
+404,Only formula structure,25,0.821,0.895,0.916,0.864,0.589
+404,Only size and position,10,0.495,0.642,0.747,0.599,0.568
+404,Only repetition,3,0.695,0.884,0.905,0.798,0.389
+404,Only dependency graph,12,0.505,0.716,0.811,0.634,0.681
+404,Only edit signature,12,0.568,0.747,0.863,0.682,0.444
+404,Only value sequence,13,0.242,0.516,0.547,0.406,0.622
+404,Only sibling comparison,6,0.137,0.463,0.526,0.341,0.702
